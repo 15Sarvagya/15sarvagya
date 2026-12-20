@@ -98,7 +98,22 @@ I'm continuously expanding my knowledge in modern AI technologies.
 
 ## 🚀 Featured Projects
 
-### 1. GlucoAI — Diabetes Risk Prediction
+### 1. Real-Time Phone Damage Detection
+
+A browser-based computer vision application that detects physical damage on mobile phones using YOLOv8 and ONNX Runtime Web. The application performs real-time damage detection directly through the user's camera.
+
+**Tech Stack:** Python | YOLOv8n | ONNX | ONNX Runtime Web | JavaScript | HTML | CSS
+
+- Implemented a YOLOv8n-based object detection model for identifying phone damage.
+- Converted the trained model into ONNX format for browser-based inference.
+- Integrated ONNX Runtime Web to run predictions directly in the browser.
+- Developed a real-time camera interface for detecting phone damage.
+- Ensured privacy-focused processing — no video is uploaded to an external server.
+- Built a responsive web application for real-time interaction.
+
+🔗 [View Live Project](https://15sarvagya.github.io/phone-damage-check/) | [View Source Code](https://github.com/15Sarvagya/phone-damage-check)
+
+### 2. GlucoAI — Diabetes Risk Prediction
 
 A machine learning-based web application that predicts diabetes risk using patient health parameters.
 
@@ -110,16 +125,15 @@ A machine learning-based web application that predicts diabetes risk using patie
 - Developed a Flask web application for interactive predictions.
 - Displays predicted risk probabilities and feature importance.
 
-🔗 [View Project on GitHub](https://github.com/15Sarvagya/diabetes-risk-predictor)
+🔗 [View Live Project](https://diabetes-risk-predictor-model.onrender.com) | [View Project on GitHub](https://github.com/15Sarvagya/diabetes-risk-predictor)
 
-### 2. Deep Learning & NLP Practice
+### 3. Deep Learning & NLP Practice
 
 Hands-on learning projects covering neural networks, image processing and sequential text modelling.
 
 **Topics:** ANN | Backpropagation | CNN | LSTM | NLP | Embeddings
 
 🔗 [Explore My Repositories](https://github.com/15Sarvagya?tab=repositories)
-
 ---
 
 <!-- ═══════════════════════ GITHUB STATS ═══════════════════════ -->
