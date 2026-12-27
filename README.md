@@ -90,7 +90,7 @@ I'm continuously expanding my knowledge in modern AI technologies.
  
  🔹 LangChain and LangGraph
 
-*These are learning goals, not a claim of completed production experience.*
+
 
 ---
 
