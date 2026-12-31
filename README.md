@@ -29,9 +29,6 @@ I build practical applications with machine learning, deep learning, computer vi
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge" alt="CSS"/>
 </p>
 
 ### Generative AI & Agents
@@ -55,7 +52,6 @@ I build practical applications with machine learning, deep learning, computer vi
 <p>
 <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras"/>
-<img src="https://img.shields.io/badge/PyTorch_(YOLOv8_training)-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge" alt="YOLOv8"/>
 <img src="https://img.shields.io/badge/ONNX_Runtime_Web-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime Web"/>
 <img src="https://img.shields.io/badge/ANN_%7C_CNN_%7C_LSTM-9333EA?style=for-the-badge" alt="ANN, CNN, LSTM"/>
@@ -96,7 +92,7 @@ An AI agent that chooses between web search, a calculator and a PDF reader to an
 - Created and deployed a Streamlit chat interface with PDF upload.
 - Scored 15/20 on tool selection in the first test run.
 
-🔗 [View Live Project](YOUR_LIVE_LINK) | [View Source Code](https://github.com/15Sarvagya/research-agent)
+🔗 [View Live Project](https://sarvagya-research-agent.streamlit.app/) | [View Source Code](https://github.com/15Sarvagya/research-agent)
 
 ### 2. Real-Time Phone Damage Detection
 A browser-based app that detects cracks, scratches and display defects on phones through the camera.
